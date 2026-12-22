@@ -1,0 +1,115 @@
+backend:
+  name: github
+  repo: fannypse/arven-portfolio
+  branch: main
+  auth_methods: [token]
+
+site_url: https://fannypse.github.io/arven-portfolio
+display_url: https://fannypse.github.io/arven-portfolio
+
+# Les photos importées sont converties en WebP, 2400 px maximum.
+media_folder: /static/images
+public_folder: /images
+media_libraries:
+  stock_assets: { providers: [] }
+  default:
+    config:
+      slugify_filename: true
+      transformations:
+        raster_image: { format: webp, quality: 86, width: 2400, height: 2400 }
+
+slug: { encoding: ascii, clean_accents: true }
+
+collections:
+  - name: projets
+    label: Projets
+    label_singular: Projet
+    icon: photo_library
+    folder: /content/projets
+    format: json
+    create: true
+    reorder: true
+    slug: "{{titre}}-{{titre_accent}}"
+    summary: "{{titre}} {{titre_accent}}"
+    thumbnail: photos.*.src
+    fields:
+      - { name: titre, label: Titre (en blanc) }
+      - { name: titre_accent, label: Suite du titre (en rouge), required: false }
+      - { name: categorie, label: "Catégorie, lieu ou date", required: false }
+      - { name: description, label: Description, widget: text, required: false }
+      - name: photos
+        label: Photos
+        widget: image
+        multiple: true
+        required: false
+        hint: Dépose plusieurs photos d’un coup. La première sert de couverture, les deux suivantes apparaissent aussi sur l’accueil.
+        fields:
+          - { name: src, label: Photo }
+          - { name: caption, label: Légende, required: false }
+          - { name: focus, label: Point important de la photo, required: false }
+      - { name: visible, label: Visible sur le site, widget: boolean, default: true }
+
+singletons:
+  - name: galerie
+    label: Galerie
+    icon: view_carousel
+    file: content/galerie.json
+    fields:
+      - { name: titre, label: Titre }
+      - { name: aide, label: Petit texte à droite, required: false }
+      - name: photos
+        label: Photos
+        widget: image
+        multiple: true
+        required: false
+        hint: Dépose plusieurs photos d’un coup.
+        fields:
+          - { name: src, label: Photo }
+          - { name: caption, label: Légende, required: false }
+          - { name: focus, label: Point important de la photo, required: false }
+  - name: accueil
+    label: Accueil
+    icon: home
+    file: content/accueil.json
+    fields:
+      - { name: accroche, label: Phrase d’accroche }
+      - { name: disponibilite, label: Ligne sous le nom, required: false }
+      - { name: bandeau, label: Mots du bandeau défilant, widget: list, required: false }
+  - name: a-propos
+    label: À propos
+    icon: person
+    file: content/a-propos.json
+    fields:
+      - { name: titre, label: Titre (en blanc) }
+      - { name: titre_accent, label: Suite du titre (en rouge), required: false }
+      - { name: photo, label: Photo, widget: image, required: false }
+      - { name: texte, label: Texte, widget: text, hint: Laisse une ligne vide pour changer de paragraphe. }
+  - name: contact
+    label: Contact
+    icon: mail
+    file: content/contact.json
+    fields:
+      - { name: titre, label: Titre }
+      - { name: titre_accent, label: Mot souligné, required: false }
+      - { name: types_projet, label: Types de projet proposés, widget: list, required: false }
+      - { name: bouton, label: Texte du bouton }
+      - { name: merci, label: Message après l’envoi }
+  - name: reglages
+    label: Réglages
+    icon: settings
+    file: content/reglages.json
+    fields:
+      - { name: nom, label: Nom affiché en grand }
+      - { name: signature, label: Signature en bas de page }
+      - { name: email, label: Adresse qui reçoit les messages, type: email }
+      - { name: instagram, label: Compte Instagram (sans @), required: false }
+      - { name: titre_google, label: Titre dans Google }
+      - { name: description_google, label: Description dans Google, widget: text }
+      - { name: image_partage, label: Image de partage (réseaux sociaux), widget: image, required: false }
+  - name: mentions-legales
+    label: Mentions légales
+    icon: gavel
+    file: content/mentions-legales.json
+    fields:
+      - { name: titre, label: Titre }
+      - { name: texte, label: Texte, widget: text }

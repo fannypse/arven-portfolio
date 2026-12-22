@@ -1,0 +1,13 @@
+{
+  "titre": "Créons,",
+  "titre_accent": "Ensemble",
+  "types_projet": [
+    "Restaurant",
+    "Street",
+    "Portrait",
+    "Événement",
+    "Autre"
+  ],
+  "bouton": "Envoyer →",
+  "merci": "Merci ! Ton message est parti."
+}

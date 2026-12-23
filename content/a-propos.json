@@ -1,6 +1,8 @@
 {
   "titre": "Derrière",
   "titre_accent": "l’objectif.",
-  "photo": "",
-  "texte": "ARVEN, photographe à Toulouse.\n\nRestauration, street, portraits, événements : des moments bruts, sublimés."
+  "photo": "/images/portrait.jpg",
+  "photo_note": "ça, c’est moi",
+  "phrase": "Je photographie les restaurants comme on les *vit.*",
+  "texte": "Ce qu’il y a dans l’assiette, les mains qui la préparent, la salle qui attend ses clients. J’aime les fonds sombres, les couleurs denses et les cadrages serrés.\n\nCe qui me fait vibrer, c’est de mettre en valeur une maison, une équipe, un produit. Je photographie aussi la rue, les visages et les événements.\n\nJe viens de Tours et je suis basée à Toulouse."
 }

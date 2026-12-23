@@ -1,0 +1,190 @@
+{
+  "order": 1,
+  "titre": "L’Aubépine",
+  "titre_accent": "",
+  "type": "Restaurant",
+  "lieu": "Tours",
+  "annee": "2026",
+  "description": "Une série complète dans un restaurant de Tours : les assiettes, l’équipe en cuisine et la salle avant le service.",
+  "couverture": "/images/aubepine-24.jpg",
+  "chapitres": [
+    {
+      "titre": "Les plats",
+      "texte": "Des assiettes photographiées comme des portraits : fond sombre, lumière douce et chaude, détails nets.",
+      "photos": [
+        {
+          "src": "/images/aubepine-27.jpg",
+          "alt": "Chou farci et girolles dans une assiette sombre"
+        },
+        {
+          "src": "/images/aubepine-16.jpg",
+          "alt": "Dessert aux tuiles blanches et au pavot sur une assiette bleue"
+        },
+        {
+          "src": "/images/aubepine-05.jpg",
+          "alt": "Dôme glacé au caramel sur un biscuit au chocolat"
+        },
+        {
+          "src": "/images/aubepine-22.jpg",
+          "alt": "Petit gâteau cannelé, crème et feuilles de chocolat"
+        },
+        {
+          "src": "/images/aubepine-41.jpg",
+          "alt": "Volaille, carottes et purée sur une assiette blanche"
+        },
+        {
+          "src": "/images/aubepine-03.jpg",
+          "alt": "Galette dorée et crème pochée dans un bouillon brun, vue de haut"
+        },
+        {
+          "src": "/images/aubepine-04.jpg",
+          "alt": "Galette dorée et crème pochée dans une assiette creuse blanche"
+        },
+        {
+          "src": "/images/aubepine-15.jpg",
+          "alt": "Détail d’un dessert aux tuiles blanches et au pavot"
+        },
+        {
+          "src": "/images/aubepine-06.jpg",
+          "alt": "Détail d’un dôme glacé au caramel et de ses points de sauce"
+        },
+        {
+          "src": "/images/aubepine-25.jpg",
+          "alt": "Petit gâteau cannelé vu de trois quarts sur un plan en inox"
+        },
+        {
+          "src": "/images/aubepine-24.jpg",
+          "alt": "Petit gâteau cannelé et crème dans une assiette beige"
+        },
+        {
+          "src": "/images/aubepine-07.jpg",
+          "alt": "Dôme glacé au caramel dans une assiette blanche à bord haut"
+        },
+        {
+          "src": "/images/aubepine-08.jpg",
+          "alt": "Dôme au caramel et petit gâteau cannelé en arrière-plan"
+        },
+        {
+          "src": "/images/aubepine-14.jpg",
+          "alt": "Dessert sur une assiette bleue, à table"
+        }
+      ]
+    },
+    {
+      "titre": "En cuisine",
+      "texte": "Les mains au travail, le dressage jusqu’au dernier détail.",
+      "photos": [
+        {
+          "src": "/images/aubepine-21.jpg",
+          "alt": "Le chef penché sur une assiette, poche à douille en main"
+        },
+        {
+          "src": "/images/aubepine-17.jpg",
+          "caption": "Dressage Entrée",
+          "alt": "Des mains gantées de noir terminent le dressage d’un poisson"
+        },
+        {
+          "src": "/images/aubepine-01.jpg",
+          "alt": "Une main dépose une feuille sur une assiette"
+        },
+        {
+          "src": "/images/aubepine-20.jpg",
+          "alt": "Des mains pochent une crème à côté d’un chou farci"
+        }
+      ]
+    },
+    {
+      "titre": "L’équipe",
+      "texte": "Le chef dans son décor, ceux qui l’entourent. Un regard, une veste, une cuisine.",
+      "photos": [
+        {
+          "src": "/images/aubepine-34.jpg",
+          "alt": "Le chef en veste noire présente son assiette"
+        },
+        {
+          "src": "/images/aubepine-40.jpg",
+          "alt": "Une cuisinière en tablier bleu sourit en tenant un dessert"
+        },
+        {
+          "src": "/images/aubepine-37.jpg",
+          "alt": "Un serveur en costume porte plusieurs petits plats"
+        },
+        {
+          "src": "/images/aubepine-35.jpg",
+          "alt": "Le chef tient une assiette et un chou"
+        },
+        {
+          "src": "/images/aubepine-36.jpg",
+          "alt": "Portrait du chef, bras croisés dans sa cuisine"
+        },
+        {
+          "src": "/images/aubepine-38.jpg",
+          "alt": "Portrait d’un homme en costume, bras croisés en cuisine"
+        },
+        {
+          "src": "/images/aubepine-39.jpg",
+          "alt": "Un homme en costume rit dans la cuisine"
+        }
+      ]
+    },
+    {
+      "titre": "La salle",
+      "texte": "Tables dressées, verres, matières : l’atmosphère d’un restaurant avant que le service commence.",
+      "photos": [
+        {
+          "src": "/images/aubepine-48.jpg",
+          "alt": "Table dressée et fauteuils en velours vert devant un mur en bois"
+        },
+        {
+          "src": "/images/aubepine-60.jpg",
+          "alt": "Deux assiettes et deux verres de vin vus de haut"
+        },
+        {
+          "src": "/images/aubepine-56.jpg",
+          "alt": "Verre de vin blanc éclairé sur un set de table vert"
+        },
+        {
+          "src": "/images/aubepine-43.jpg",
+          "alt": "La salle vue dans un miroir rond, sous des suspensions en cuivre"
+        },
+        {
+          "src": "/images/aubepine-49.jpg",
+          "alt": "Détail d’un verre de vin blanc"
+        },
+        {
+          "src": "/images/aubepine-45.jpg",
+          "alt": "Table dressée et fauteuils en velours vert"
+        },
+        {
+          "src": "/images/aubepine-63.jpg",
+          "alt": "Deux plats et des verres de vin sur une table sombre"
+        },
+        {
+          "src": "/images/aubepine-55.jpg",
+          "alt": "Verres de vin blanc dans la lumière du jour"
+        },
+        {
+          "src": "/images/aubepine-47.jpg",
+          "alt": "Verres de vin blanc sur une table dressée"
+        },
+        {
+          "src": "/images/aubepine-64.jpg",
+          "alt": "Poisson et volaille servis à table"
+        },
+        {
+          "src": "/images/aubepine-54.jpg",
+          "alt": "Verres, couverts et serviette sur des sets verts"
+        },
+        {
+          "src": "/images/aubepine-46.jpg",
+          "alt": "Table dressée pour quatre devant un mur en bois"
+        },
+        {
+          "src": "/images/aubepine-59.jpg",
+          "alt": "Table servie avec deux plats, vue d’ensemble"
+        }
+      ]
+    }
+  ],
+  "visible": true
+}

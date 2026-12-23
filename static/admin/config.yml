@@ -29,24 +29,38 @@ collections:
     format: json
     create: true
     reorder: true
-    slug: "{{titre}}-{{titre_accent}}"
+    slug: "{{titre}}"
     summary: "{{titre}} {{titre_accent}}"
-    thumbnail: photos.*.src
+    thumbnail: couverture
     fields:
-      - { name: titre, label: Titre (en blanc) }
+      - { name: titre, label: Nom du restaurant ou du projet (en blanc) }
       - { name: titre_accent, label: Suite du titre (en rouge), required: false }
-      - { name: categorie, label: "Catégorie, lieu ou date", required: false }
-      - { name: description, label: Description, widget: text, required: false }
-      - name: photos
-        label: Photos
-        widget: image
-        multiple: true
+      - { name: type, label: Type, required: false, hint: "Restaurant, café, marque, événement..." }
+      - { name: lieu, label: Ville, required: false }
+      - { name: annee, label: Année, required: false }
+      - { name: description, label: Présentation du projet, widget: text, required: false }
+      - { name: couverture, label: Photo de couverture, widget: image, required: false, hint: Une photo horizontale rend mieux. Sans couverture, la première photo est utilisée. }
+      - name: chapitres
+        label: Chapitres
+        label_singular: Chapitre
+        widget: list
         required: false
-        hint: Dépose plusieurs photos d’un coup. La première sert de couverture, les deux suivantes apparaissent aussi sur l’accueil.
+        summary: "{{titre}}"
+        hint: "Par exemple : Les plats, En cuisine, La salle."
         fields:
-          - { name: src, label: Photo }
-          - { name: caption, label: Légende, required: false }
-          - { name: focus, label: Point important de la photo, required: false }
+          - { name: titre, label: Titre du chapitre }
+          - { name: texte, label: Texte, widget: text, required: false }
+          - name: photos
+            label: Photos
+            widget: image
+            multiple: true
+            required: false
+            hint: Dépose plusieurs photos d’un coup.
+            fields:
+              - { name: src, label: Photo }
+              - { name: caption, label: Légende, required: false }
+              - { name: alt, label: Description pour Google et les malvoyants, required: false }
+              - { name: focus, label: Point important de la photo, required: false }
       - { name: visible, label: Visible sur le site, widget: boolean, default: true }
 
 singletons:
@@ -62,17 +76,27 @@ singletons:
         widget: image
         multiple: true
         required: false
-        hint: Dépose plusieurs photos d’un coup.
+        hint: Dépose plusieurs photos d’un coup. Sans photo, la galerie n’apparaît pas.
         fields:
           - { name: src, label: Photo }
           - { name: caption, label: Légende, required: false }
+          - { name: alt, label: Description pour Google et les malvoyants, required: false }
           - { name: focus, label: Point important de la photo, required: false }
+  - name: page-projets
+    label: Page Projets
+    icon: grid_view
+    file: content/projets.json
+    fields:
+      - { name: titre, label: Titre }
+      - { name: suite_titre, label: Titre de la dernière case, required: false, hint: Vide = la case disparaît. }
+      - { name: suite_texte, label: Texte de la dernière case, required: false }
+      - { name: suite_bouton, label: Lien de la dernière case, required: false }
   - name: accueil
     label: Accueil
     icon: home
     file: content/accueil.json
     fields:
-      - { name: accroche, label: Phrase d’accroche }
+      - { name: accroche, label: Phrase d’accroche, hint: "Entre *étoiles* : écrit à la main. Entre ~vagues~ : barré." }
       - { name: disponibilite, label: Ligne sous le nom, required: false }
       - { name: bandeau, label: Mots du bandeau défilant, widget: list, required: false }
   - name: a-propos
@@ -82,7 +106,9 @@ singletons:
     fields:
       - { name: titre, label: Titre (en blanc) }
       - { name: titre_accent, label: Suite du titre (en rouge), required: false }
-      - { name: photo, label: Photo, widget: image, required: false }
+      - { name: photo, label: Photo de toi, widget: image, required: false, hint: Sans photo, le logo est affiché en grand. }
+      - { name: photo_note, label: Petit mot sous la photo, required: false }
+      - { name: phrase, label: Grande phrase, hint: "Entre *étoiles* : écrit à la main." }
       - { name: texte, label: Texte, widget: text, hint: Laisse une ligne vide pour changer de paragraphe. }
   - name: contact
     label: Contact

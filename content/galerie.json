@@ -1,5 +1,38 @@
 {
   "titre": "Galerie",
   "aide": "Glisse ↓ pour défiler →",
-  "photos": []
+  "photos": [
+    {
+      "src": "/images/fuego.jpg",
+      "alt": "Le chef flambe une poêle, de grandes flammes devant le carrelage"
+    },
+    {
+      "src": "/images/aubepine-27.jpg",
+      "alt": "Chou farci et girolles dans une assiette sombre"
+    },
+    {
+      "src": "/images/aubepine-21.jpg",
+      "alt": "Le chef penché sur une assiette, poche à douille en main"
+    },
+    {
+      "src": "/images/aubepine-16.jpg",
+      "alt": "Dessert aux tuiles blanches et au pavot sur une assiette bleue"
+    },
+    {
+      "src": "/images/aubepine-56.jpg",
+      "alt": "Verre de vin blanc éclairé sur un set de table vert"
+    },
+    {
+      "src": "/images/aubepine-40.jpg",
+      "alt": "Une cuisinière en tablier bleu sourit en tenant un dessert"
+    },
+    {
+      "src": "/images/aubepine-05.jpg",
+      "alt": "Dôme glacé au caramel sur un biscuit au chocolat"
+    },
+    {
+      "src": "/images/aubepine-43.jpg",
+      "alt": "La salle vue dans un miroir rond, sous des suspensions en cuivre"
+    }
+  ]
 }
